@@ -1,8 +1,3 @@
 # Using for loop 
-### by for loop we can make various type of pattern like
+### by for loop we can make various type of pattern.
 
-****
- ***
-  **
-   *
-this
